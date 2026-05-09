@@ -1,0 +1,7 @@
+name: UniversialAntiDupe
+version: "1.0"
+main: com.h2ph.bundleantidupe.BundleAntiDupePlugin
+api-version: "1.21"
+author: Tejano
+description: Anrti Dupe
+folia-supported: true
